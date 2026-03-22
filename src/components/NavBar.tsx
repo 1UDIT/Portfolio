@@ -43,7 +43,7 @@ export default function NavBar() {
                     <ThemeSwitcher className='hidden md:block' />
                     <div className="menu-toggle md:hidden" onClick={() => setIsOpen(value => !value)}>
                         <div
-                            className="hamburger bg-foreground text-foreground before:bg-foreground after:bg-foreground"></div>
+                            className="hamburger bg-white after:bg-white before:bg-white dark:bg-foreground text-foreground dark:before:bg-foreground dark:after:bg-foreground"></div>
 
                     </div>
 
@@ -54,7 +54,7 @@ export default function NavBar() {
                                 animate={{ opacity: 1, x1: 10 }}
                                 exit={{ opacity: 0, x1: -100 }}
                                 transition={{ duration: 0.5 }}
-                                className="menu md:hidden  items-center dark:text-white text-gray-950  mt-4  gap-4 md:mt-0 h-screen bg-gray-800 flex flex-col justify-center dark:bg-gray-950">
+                                className="menu md:hidden  items-center dark:text-white text-gray-950  gap-4 md:mt-0 h-screen bg-gray-800 flex flex-col justify-center dark:bg-gray-950">
                                 <li>
                                     <Link
                                         className="font-medium text-sm border-b-2 border-transparent transition-colors hover:text-gray-900 hover:border-gray-100 dark:hover:text-gray-50 dark:hover:border-gray-800"
