@@ -43,7 +43,8 @@ export default function NavBar() {
                     <ThemeSwitcher className='hidden md:block' />
                     <div className="menu-toggle md:hidden" onClick={() => setIsOpen(value => !value)}>
                         <div
-                            className="hamburger bg-white after:bg-white before:bg-white dark:bg-foreground text-foreground dark:before:bg-foreground dark:after:bg-foreground"></div>
+                            className="hamburger bg-black after:bg-black 
+                            before:bg-black dark:bg-white text-foreground dark:before:bg-white dark:after:bg-white"></div>
 
                     </div>
 

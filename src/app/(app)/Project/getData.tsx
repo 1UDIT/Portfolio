@@ -1,5 +1,5 @@
 import { FaReact, FaNode } from "react-icons/fa";
-import { SiShadcnui, SiNextdotjs, SiSocketdotio, SiRedux, SiMongodb, SiNodedotjs } from "react-icons/si";
+import { SiShadcnui, SiNextdotjs, SiSocketdotio, SiRedux, SiMongodb, SiNodedotjs, SiReact, SiPython, SiPandas } from "react-icons/si";
 import { TbBrandReactNative } from "react-icons/tb";
 import { DiMongodb } from "react-icons/di";
 type Api = {
@@ -50,6 +50,16 @@ const GetDataCall: Api[] = [
         Preview: '',
         Code: [
             <SiNextdotjs key="SiNextdotjs" className="h-6 w-12 " />, <SiRedux key="SiRedux" className="h-6 w-12 " />, <SiNodedotjs key='SiNodedotjs' className="h-6 w-12 " />
+        ] 
+    },
+    {
+        Index: 5,
+        Image: `/img/Data_Analytics_Dashboard.png`,
+        Name: 'Data Analytics Dashboard',
+        Link: "https://github.com/1UDIT/Analytics-Dashboard-UI",
+        Preview: 'https://analyticsdashboard-xi.vercel.app',
+        Code: [
+            <SiReact key="SiReact" className="h-6 w-12 " />, <SiPandas key="SiPandas" className="h-6 w-12 " />, <SiPython key='SiPython' className="h-6 w-12 " />
         ] 
     },
 
